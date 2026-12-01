@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T21:00:00Z",
+  "title": "Design System: Agentic AI a gyakorlatban",
+  "extensions": {
+    "colorMeta": {
+      "agent-finding": {
+        "role": "primary",
+        "displayName": "Agent finding",
+        "canonical": "#FF8A3D",
+        "tonalRamp": [
+          "oklch(15% 0.050 51)",
+          "oklch(26% 0.092 51)",
+          "oklch(38% 0.133 51)",
+          "oklch(50% 0.167 51)",
+          "oklch(62% 0.167 51)",
+          "oklch(74% 0.133 51)",
+          "oklch(85% 0.083 51)",
+          "oklch(95% 0.037 51)"
+        ]
+      },
+      "human-voice": {
+        "role": "secondary",
+        "displayName": "Human voice",
+        "canonical": "#B2D9FF",
+        "tonalRamp": [
+          "oklch(15% 0.020 248)",
+          "oklch(26% 0.037 248)",
+          "oklch(38% 0.054 248)",
+          "oklch(50% 0.067 248)",
+          "oklch(62% 0.067 248)",
+          "oklch(74% 0.054 248)",
+          "oklch(85% 0.034 248)",
+          "oklch(95% 0.015 248)"
+        ]
+      },
+      "human-voice-on-cream": {
+        "role": "secondary",
+        "displayName": "Human voice on cream",
+        "canonical": "#12407A",
+        "tonalRamp": [
+          "oklch(15% 0.033 256)",
+          "oklch(26% 0.061 256)",
+          "oklch(38% 0.088 256)",
+          "oklch(50% 0.110 256)",
+          "oklch(62% 0.110 256)",
+          "oklch(74% 0.088 256)",
+          "oklch(85% 0.055 256)",
+          "oklch(95% 0.024 256)"
+        ]
+      },
+      "thread-pink": {
+        "role": "tertiary",
+        "displayName": "Thread pink",
+        "canonical": "#E86BD6",
+        "tonalRamp": [
+          "oklch(15% 0.059 333)",
+          "oklch(26% 0.109 333)",
+          "oklch(38% 0.159 333)",
+          "oklch(50% 0.198 333)",
+          "oklch(62% 0.198 333)",
+          "oklch(74% 0.159 333)",
+          "oklch(85% 0.099 333)",
+          "oklch(95% 0.044 333)"
+        ]
+      },
+      "thread-sky": {
+        "role": "tertiary",
+        "displayName": "Thread sky",
+        "canonical": "#8FD3FF",
+        "tonalRamp": [
+          "oklch(15% 0.028 238)",
+          "oklch(26% 0.051 238)",
+          "oklch(38% 0.074 238)",
+          "oklch(50% 0.092 238)",
+          "oklch(62% 0.092 238)",
+          "oklch(74% 0.074 238)",
+          "oklch(85% 0.046 238)",
+          "oklch(95% 0.020 238)"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Ground",
+        "canonical": "#050609",
+        "tonalRamp": [
+          "oklch(15% 0.003 268)",
+          "oklch(26% 0.005 268)",
+          "oklch(38% 0.007 268)",
+          "oklch(50% 0.009 268)",
+          "oklch(62% 0.009 268)",
+          "oklch(74% 0.007 268)",
+          "oklch(85% 0.004 268)",
+          "oklch(95% 0.002 268)"
+        ]
+      },
+      "cream": {
+        "role": "neutral",
+        "displayName": "Cream",
+        "canonical": "#F0EBE0",
+        "tonalRamp": [
+          "oklch(15% 0.005 86)",
+          "oklch(26% 0.009 86)",
+          "oklch(38% 0.012 86)",
+          "oklch(50% 0.016 86)",
+          "oklch(62% 0.016 86)",
+          "oklch(74% 0.012 86)",
+          "oklch(85% 0.008 86)",
+          "oklch(95% 0.003 86)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#F5F5F7",
+        "tonalRamp": [
+          "oklch(15% 0.001 286)",
+          "oklch(26% 0.001 286)",
+          "oklch(38% 0.002 286)",
+          "oklch(50% 0.003 286)",
+          "oklch(62% 0.003 286)",
+          "oklch(74% 0.002 286)",
+          "oklch(85% 0.001 286)",
+          "oklch(95% 0.001 286)"
+        ]
+      },
+      "soft": {
+        "role": "neutral",
+        "displayName": "Soft",
+        "canonical": "#C9CCD6",
+        "tonalRamp": [
+          "oklch(15% 0.004 273)",
+          "oklch(26% 0.008 273)",
+          "oklch(38% 0.011 273)",
+          "oklch(50% 0.014 273)",
+          "oklch(62% 0.014 273)",
+          "oklch(74% 0.011 273)",
+          "oklch(85% 0.007 273)",
+          "oklch(95% 0.003 273)"
+        ]
+      },
+      "mute": {
+        "role": "neutral",
+        "displayName": "Mute",
+        "canonical": "#8C919E",
+        "tonalRamp": [
+          "oklch(15% 0.006 269)",
+          "oklch(26% 0.011 269)",
+          "oklch(38% 0.016 269)",
+          "oklch(50% 0.020 269)",
+          "oklch(62% 0.020 269)",
+          "oklch(74% 0.016 269)",
+          "oklch(85% 0.010 269)",
+          "oklch(95% 0.004 269)"
+        ]
+      },
+      "mute-on-cream": {
+        "role": "neutral",
+        "displayName": "Mute on cream",
+        "canonical": "#3A3D47",
+        "tonalRamp": [
+          "oklch(15% 0.005 272)",
+          "oklch(26% 0.010 272)",
+          "oklch(38% 0.014 272)",
+          "oklch(50% 0.018 272)",
+          "oklch(62% 0.018 272)",
+          "oklch(74% 0.014 272)",
+          "oklch(85% 0.009 272)",
+          "oklch(95% 0.004 272)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display-number": {
+        "displayName": "Display number",
+        "purpose": "One number in the deck: the 29%."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "Cover title and the cream statement."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "The slide title, one per slide, at left 184 top 88."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Names of stations, destinations and steps; the value read from the poster."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The one sentence a slide must land in plain type."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Explanation, in soft."
+      },
+      "body-strong": {
+        "displayName": "Body strong",
+        "purpose": "Short labels and emphasis, in ink."
+      },
+      "voice": {
+        "displayName": "Voice",
+        "purpose": "The speaker's line and questions for art historians; serif italic, pale blue."
+      },
+      "voice-display": {
+        "displayName": "Voice display",
+        "purpose": "When the question is the slide."
+      },
+      "quote": {
+        "displayName": "Quote",
+        "purpose": "Quoted English source text, upright serif, cream."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Tracked mono in capitals: field names, captions, legends, row names, page numbers."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "File paths, skill names, URLs."
+      }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": []
+  },
+  "components": [
+    {
+      "name": "Thread with knots",
+      "kind": "custom",
+      "description": "A thread leaves the band at x 120, carries the fixed gradient and passes cream knots. The cream bar stands in for the embroidery band raster.",
+      "html": "<svg class=\"ds-thread\" viewBox=\"0 0 1920 240\" role=\"img\" aria-label=\"A thread from the band with four knots\"><defs><linearGradient id=\"ds-g-thread\" gradientUnits=\"userSpaceOnUse\" x1=\"120\" y1=\"0\" x2=\"1900\" y2=\"0\"><stop offset=\"0\" stop-color=\"#F0EBE0\"/><stop offset=\"0.3\" stop-color=\"#FF8A3D\"/><stop offset=\"0.62\" stop-color=\"#E86BD6\"/><stop offset=\"1\" stop-color=\"#8FD3FF\"/></linearGradient><filter id=\"ds-gl-thread\" x=\"-300%\" y=\"-300%\" width=\"700%\" height=\"700%\"><feGaussianBlur stdDeviation=\"5\"/></filter><clipPath id=\"ds-c-thread\"><rect x=\"0\" y=\"0\" width=\"1920\" height=\"240\"></rect></clipPath></defs><rect x=\"0\" y=\"0\" width=\"120\" height=\"240\" fill=\"#F0EBE0\"/><g clip-path=\"url(#ds-c-thread)\"><path d=\"M120 120 L1510 120\" fill=\"none\" stroke=\"url(#ds-g-thread)\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"520\" cy=\"120\" r=\"11\" fill=\"#F0EBE0\"/><circle cx=\"850\" cy=\"120\" r=\"11\" fill=\"#F0EBE0\"/><circle cx=\"1180\" cy=\"120\" r=\"11\" fill=\"#F0EBE0\"/><circle cx=\"1510\" cy=\"120\" r=\"15\" fill=\"#F0EBE0\"/><circle cx=\"121\" cy=\"120\" r=\"11\" fill=\"#FFFFFF\" opacity=\"0.7\" filter=\"url(#ds-gl-thread)\"/><circle cx=\"121\" cy=\"120\" r=\"4.5\" fill=\"#FFFFFF\"/></g></svg>",
+      "css": ".ds-thread { display:block; width:100%; height:auto; background:#050609; }"
+    },
+    {
+      "name": "Question ring and loop",
+      "kind": "custom",
+      "description": "An open pale-blue ring is a question for art historians. A loop hanging from it is the round trip to them and back.",
+      "html": "<svg class=\"ds-question\" viewBox=\"0 0 1920 360\" role=\"img\" aria-label=\"A thread with an open blue ring, a loop, and an open ring at its end\"><defs><linearGradient id=\"ds-g-question\" gradientUnits=\"userSpaceOnUse\" x1=\"120\" y1=\"0\" x2=\"1900\" y2=\"0\"><stop offset=\"0\" stop-color=\"#F0EBE0\"/><stop offset=\"0.3\" stop-color=\"#FF8A3D\"/><stop offset=\"0.62\" stop-color=\"#E86BD6\"/><stop offset=\"1\" stop-color=\"#8FD3FF\"/></linearGradient><filter id=\"ds-gl-question\" x=\"-300%\" y=\"-300%\" width=\"700%\" height=\"700%\"><feGaussianBlur stdDeviation=\"5\"/></filter></defs><rect x=\"0\" y=\"0\" width=\"120\" height=\"360\" fill=\"#F0EBE0\"/><path d=\"M120 110 L1495 110\" fill=\"none\" stroke=\"url(#ds-g-question)\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M635 110 C555 200 565 290 635 290 C705 290 715 200 635 110\" fill=\"none\" stroke=\"#B2D9FF\" stroke-width=\"3\"/><circle cx=\"420\" cy=\"110\" r=\"11\" fill=\"#F0EBE0\"/><circle cx=\"635\" cy=\"110\" r=\"11\" fill=\"#050609\" stroke=\"#B2D9FF\" stroke-width=\"4\"/><circle cx=\"850\" cy=\"110\" r=\"11\" fill=\"#F0EBE0\"/><circle cx=\"1507\" cy=\"110\" r=\"11\" fill=\"#050609\" stroke=\"#B2D9FF\" stroke-width=\"4\"/><circle cx=\"121\" cy=\"110\" r=\"11\" fill=\"#FFFFFF\" opacity=\"0.7\" filter=\"url(#ds-gl-question)\"/><circle cx=\"121\" cy=\"110\" r=\"4.5\" fill=\"#FFFFFF\"/></svg>",
+      "css": ".ds-question { display:block; width:100%; height:auto; background:#050609; }"
+    },
+    {
+      "name": "Unwritten knots",
+      "kind": "custom",
+      "description": "Hollow cream knots on a dashed thread: designed but not yet written.",
+      "html": "<svg class=\"ds-unwritten\" viewBox=\"0 0 1920 200\" role=\"img\" aria-label=\"A dashed thread with four hollow knots\"><defs><linearGradient id=\"ds-g-unwritten\" gradientUnits=\"userSpaceOnUse\" x1=\"120\" y1=\"0\" x2=\"1900\" y2=\"0\"><stop offset=\"0\" stop-color=\"#F0EBE0\"/><stop offset=\"0.3\" stop-color=\"#FF8A3D\"/><stop offset=\"0.62\" stop-color=\"#E86BD6\"/><stop offset=\"1\" stop-color=\"#8FD3FF\"/></linearGradient><filter id=\"ds-gl-unwritten\" x=\"-300%\" y=\"-300%\" width=\"700%\" height=\"700%\"><feGaussianBlur stdDeviation=\"5\"/></filter></defs><rect x=\"0\" y=\"0\" width=\"120\" height=\"200\" fill=\"#F0EBE0\"/><path d=\"M120 100 L1510 100\" fill=\"none\" stroke=\"url(#ds-g-unwritten)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-dasharray=\"14 12\"/><circle cx=\"520\" cy=\"100\" r=\"12\" fill=\"#050609\" stroke=\"#F0EBE0\" stroke-width=\"4\"/><circle cx=\"850\" cy=\"100\" r=\"12\" fill=\"#050609\" stroke=\"#F0EBE0\" stroke-width=\"4\"/><circle cx=\"1180\" cy=\"100\" r=\"12\" fill=\"#050609\" stroke=\"#F0EBE0\" stroke-width=\"4\"/><circle cx=\"1510\" cy=\"100\" r=\"12\" fill=\"#050609\" stroke=\"#F0EBE0\" stroke-width=\"4\"/><circle cx=\"121\" cy=\"100\" r=\"11\" fill=\"#FFFFFF\" opacity=\"0.7\" filter=\"url(#ds-gl-unwritten)\"/><circle cx=\"121\" cy=\"100\" r=\"4.5\" fill=\"#FFFFFF\"/></svg>",
+      "css": ".ds-unwritten { display:block; width:100%; height:auto; background:#050609; }"
+    },
+    {
+      "name": "Now, fog and destination",
+      "kind": "custom",
+      "description": "The map: closed knots behind, an orange knot for where the work stands, dotted fog ahead, and a ringed cream dot for the destination.",
+      "html": "<svg class=\"ds-map\" viewBox=\"0 0 1920 380\" role=\"img\" aria-label=\"A route with three closed knots, an orange now marker, dotted fog and a destination\"><defs><linearGradient id=\"ds-g-map\" gradientUnits=\"userSpaceOnUse\" x1=\"120\" y1=\"0\" x2=\"1900\" y2=\"0\"><stop offset=\"0\" stop-color=\"#F0EBE0\"/><stop offset=\"0.3\" stop-color=\"#FF8A3D\"/><stop offset=\"0.62\" stop-color=\"#E86BD6\"/><stop offset=\"1\" stop-color=\"#8FD3FF\"/></linearGradient><filter id=\"ds-gl-map\" x=\"-300%\" y=\"-300%\" width=\"700%\" height=\"700%\"><feGaussianBlur stdDeviation=\"5\"/></filter></defs><rect x=\"0\" y=\"0\" width=\"120\" height=\"380\" fill=\"#F0EBE0\"/><path d=\"M120 290 C220 290 260 290 330 290 C420 290 470 210 560 210 C650 210 710 270 800 270 C890 270 950 170 1040 170\" fill=\"none\" stroke=\"url(#ds-g-map)\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M1040 170 C1130 170 1200 240 1320 210 C1440 180 1500 80 1650 80\" fill=\"none\" stroke=\"#C9CCD6\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-dasharray=\"2 16\"/><path d=\"M1040 170 C1140 150 1210 200 1320 180 C1430 160 1490 60 1640 52\" fill=\"none\" stroke=\"#8C919E\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"2 15\" opacity=\"0.8\"/><path d=\"M1040 170 C1120 200 1190 275 1320 242 C1450 210 1510 115 1652 108\" fill=\"none\" stroke=\"#8C919E\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"2 19\" opacity=\"0.8\"/><circle cx=\"330\" cy=\"290\" r=\"11\" fill=\"#F0EBE0\"/><circle cx=\"560\" cy=\"210\" r=\"11\" fill=\"#F0EBE0\"/><circle cx=\"800\" cy=\"270\" r=\"11\" fill=\"#F0EBE0\"/><circle cx=\"1040\" cy=\"170\" r=\"26\" fill=\"none\" stroke=\"#FF8A3D\" stroke-width=\"3\"/><circle cx=\"1040\" cy=\"170\" r=\"13\" fill=\"#FF8A3D\"/><circle cx=\"1680\" cy=\"80\" r=\"26\" fill=\"none\" stroke=\"#F0EBE0\" stroke-width=\"4\"/><circle cx=\"1680\" cy=\"80\" r=\"9\" fill=\"#F0EBE0\"/><circle cx=\"121\" cy=\"290\" r=\"11\" fill=\"#FFFFFF\" opacity=\"0.7\" filter=\"url(#ds-gl-map)\"/><circle cx=\"121\" cy=\"290\" r=\"4.5\" fill=\"#FFFFFF\"/></svg>",
+      "css": ".ds-map { display:block; width:100%; height:auto; background:#050609; }"
+    },
+    {
+      "name": "Finding ring",
+      "kind": "custom",
+      "refersTo": "finding-ring",
+      "description": "An orange rectangle over the exact part of a poster that supports a claim, joined to its thread by a 5px orange lead-in. Shown here on a plain stand-in for the scan.",
+      "html": "<div class=\"ds-ring-stage\"><div class=\"ds-ring-lead\"></div><div class=\"ds-ring-poster\"><div class=\"ds-ring\"></div></div></div>",
+      "css": ".ds-ring-stage { position:relative; height:200px; background:#050609; } .ds-ring-poster { position:absolute; left:120px; top:20px; width:300px; height:160px; background:#C9CCD6; } .ds-ring { position:absolute; left:40px; top:30px; width:180px; height:80px; border:5px solid #FF8A3D; box-sizing:border-box; border-radius:10px; } .ds-ring-lead { position:absolute; left:20px; top:88px; width:140px; height:5px; background:#FF8A3D; }"
+    },
+    {
+      "name": "Catalogue row",
+      "kind": "custom",
+      "description": "The catalogue's old value left of the knot, the value read from the poster right of it, both sitting on the thread.",
+      "html": "<div class=\"ds-row\"><div class=\"ds-row-old\"><p class=\"ds-row-label\">ALKOTÓ</p><p class=\"ds-row-old-v\">Kende István</p></div><div class=\"ds-row-new\"><p class=\"ds-row-new-v\">Kassó, Kaján (szignó)</p></div><div class=\"ds-row-thread\"></div><div class=\"ds-row-knot\"></div></div>",
+      "css": ".ds-row { position:relative; display:flex; align-items:flex-end; width:900px; height:150px; padding-bottom:28px; box-sizing:content-box; background:#050609; } .ds-row p { margin:0; } .ds-row-old { width:300px; } .ds-row-label { font-family:'DM Mono', 'Courier New', monospace; font-size:24px; letter-spacing:2.6px; line-height:1.3; color:#8C919E; } .ds-row-old-v { font-family:'Hanken Grotesk', Arial, sans-serif; font-size:32px; line-height:1.2; color:#C9CCD6; margin-top:4px; } .ds-row-new { width:600px; padding-left:36px; box-sizing:border-box; } .ds-row-new-v { font-family:'Archivo', Arial, sans-serif; font-stretch:125%; font-weight:400; font-size:40px; line-height:1.12; color:#F5F5F7; } .ds-row-thread { position:absolute; left:0; top:168px; width:900px; height:3px; background:#FF8A3D; } .ds-row-knot { position:absolute; left:306px; top:160px; width:20px; height:20px; border-radius:50%; background:#F0EBE0; }"
+    },
+    {
+      "name": "Title and voice",
+      "kind": "custom",
+      "refersTo": "slide-title",
+      "description": "The slide title in light expanded Archivo, a body line, and the speaker's line in pale blue serif italic.",
+      "html": "<div class=\"ds-type\"><h2 class=\"ds-type-title\">Négy lépés, mindegyik egy leírt feladat</h2><p class=\"ds-type-body\">Profil minden plakátról, felügyelet nélkül. Ami nem tudható, ismeretlen marad.</p><p class=\"ds-type-voice\">Az ágens kérdez, én válaszolok, a döntést leírja.</p><p class=\"ds-type-label\">1953 · „ÜTKÖZŐ”</p></div>",
+      "css": ".ds-type { background:#050609; padding:48px 64px; } .ds-type h2, .ds-type p { margin:0; } .ds-type-title { font-family:'Archivo', Arial, sans-serif; font-stretch:125%; font-weight:300; font-size:60px; line-height:1.1; letter-spacing:-0.6px; color:#F5F5F7; } .ds-type-body { font-family:'Hanken Grotesk', Arial, sans-serif; font-size:32px; line-height:1.3; color:#C9CCD6; margin-top:22px; } .ds-type-voice { font-family:'Instrument Serif', Georgia, serif; font-style:italic; font-size:40px; line-height:1.14; color:#B2D9FF; margin-top:22px; } .ds-type-label { font-family:'DM Mono', 'Courier New', monospace; font-size:24px; letter-spacing:2.6px; line-height:1.3; color:#8C919E; margin-top:22px; }"
+    },
+    {
+      "name": "Statement on cream",
+      "kind": "custom",
+      "refersTo": "slide-statement",
+      "description": "The one inverted slide: cream ground, dark display type, dark knots, the thread turning dotted after the last closed knot.",
+      "html": "<div class=\"ds-cream\"><h2 class=\"ds-cream-statement\">Ebből még semmi nem futott le</h2><svg class=\"ds-cream-thread\" viewBox=\"0 0 1920 80\" role=\"img\" aria-label=\"Closed knots, then open knots on a dotted thread\"><path d=\"M0 40 L888 40\" fill=\"none\" stroke=\"#050609\" stroke-width=\"4\"/><path d=\"M888 40 L1920 40\" fill=\"none\" stroke=\"#050609\" stroke-width=\"4\" stroke-dasharray=\"4 12\"/><circle cx=\"772\" cy=\"40\" r=\"15\" fill=\"#050609\"/><circle cx=\"830\" cy=\"40\" r=\"15\" fill=\"#050609\"/><circle cx=\"888\" cy=\"40\" r=\"15\" fill=\"#050609\"/><circle cx=\"946\" cy=\"40\" r=\"13\" fill=\"#F0EBE0\" stroke=\"#050609\" stroke-width=\"4\"/><circle cx=\"1004\" cy=\"40\" r=\"13\" fill=\"#F0EBE0\" stroke=\"#050609\" stroke-width=\"4\"/><circle cx=\"1062\" cy=\"40\" r=\"13\" fill=\"#F0EBE0\" stroke=\"#050609\" stroke-width=\"4\"/></svg><p class=\"ds-cream-voice\">A tervet is ágenssel készítettem.</p></div>",
+      "css": ".ds-cream { background:#F0EBE0; padding:48px 64px; } .ds-cream h2, .ds-cream p { margin:0; } .ds-cream-statement { font-family:'Archivo', Arial, sans-serif; font-stretch:125%; font-weight:300; font-size:96px; line-height:1.04; letter-spacing:-1.2px; color:#050609; } .ds-cream-thread { display:block; width:100%; height:auto; margin:32px 0; } .ds-cream-voice { font-family:'Instrument Serif', Georgia, serif; font-style:italic; font-size:60px; line-height:1.1; color:#12407A; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Szál (the thread)",
+    "overview": "Every slide replays the conference picture of MOME Tech Konferencia 2026 / Margins2models with the talk's own content. A cream embroidery band stands at the left edge and is the collection. Threads leave it, pass labelled knots (the agent's work) and end at a poster, a ring, or a named destination. The slide's argument is read along the thread from left to right.\n\nThe deck stays close to the conference identity on the owner's instruction. The band is cut from the conference poster and cleaned. Archivo at expanded width stands in for the conference's wide grotesque, Instrument Serif italic for its \"Margins2models\" italic, DM Mono for its tracked mono line. The ground is near-black, the type is light and wide, and there is a great deal of empty dark space around each drawing.\n\nStructure is carried by thread, knot and ring. There are no cards, panels or boxes. Museum poster scans are the only imagery, shown large enough to read and never decorated. The deck is one fixed size (1920×1080) for an LED wall; it is not a responsive surface.",
+    "keyCharacteristics": [
+      "An embroidery band 120px wide at the left edge of all 14 slides.",
+      "One iridescent thread gradient, cream to orange to pink to blue, fixed to the canvas.",
+      "Orange marks what the agent finds; pale blue serif italic is the human voice.",
+      "Posters at near full slide height, square-cornered and unframed.",
+      "One cream slide that inverts the ground for the plainest statement in the talk.",
+      "No motion: nothing animates, and slides change without a transition."
+    ],
+    "rules": [
+      {
+        "name": "The Two Voices Rule",
+        "body": "Orange belongs to the agent and pale blue to people. Neither is used for decoration, emphasis or a third meaning.",
+        "section": "colors"
+      },
+      {
+        "name": "The Never Colour Alone Rule",
+        "body": "Each colour role has a second signal. Blue text is always serif italic; a question is an open ring where a finding is a filled knot or a rectangle on the poster; agent and expert rows are named in words.",
+        "section": "colors"
+      },
+      {
+        "name": "The Fixed Gradient Rule",
+        "body": "The gradient is anchored to the canvas, not to each path, so a thread is cream at the band, orange about a third of the way across and blue only at the far right. A short thread stays warm.",
+        "section": "colors"
+      },
+      {
+        "name": "The Seven Sizes Rule",
+        "body": "Text is 200, 96, 60, 48, 40, 32 or 24px. Nothing is smaller than 24px. Two elements in the build sit off this ramp (the cover subtitle at 44px, the answers on the loop slide at 36px); they are not sizes to reuse.",
+        "section": "typography"
+      },
+      {
+        "name": "The Four Families Rule",
+        "body": "The slide format allows four font families and the deck uses all four. A new role takes an existing family.",
+        "section": "typography"
+      },
+      {
+        "name": "The Italic Is A Person Rule",
+        "body": "Serif italic is only ever a human speaking or asking. Quoted documents are upright serif; everything the deck states as fact is grotesque.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do start every thread at the band (x 120) and end it at something: a poster, a ring, a knot or a named destination.",
+      "Do keep orange for the agent and pale blue serif italic for people, and give each a second signal in shape or type.",
+      "Do show posters large, square-cornered and whole, with the orange ring sized to the region it cites.",
+      "Do use an open blue ring for a question handed to art historians and a hollow cream knot on a dashed thread for work that is designed but not written.",
+      "Do keep text on the seven sizes and at 24px or larger.",
+      "Do give each new slide's SVG gradient and filter ids the slide's own suffix.",
+      "Do keep content between x 184 and x 1856."
+    ],
+    "donts": [
+      "Don't add cards, panels, boxes or filled containers. The QR plate is the single exception.",
+      "Don't use clip-path, masks, CSS background images, z-index, attribute selectors or nested rules; the slide format forbids them.",
+      "Don't add a fifth font family.",
+      "Don't add any animation or slide transition.",
+      "Don't add shadows, glows or blur beyond the point where a thread leaves the band.",
+      "Don't use generated imagery or decorate a scan. Images are the museum's poster scans and crops from them.",
+      "Don't set a second cream slide; the inversion works because it happens once.",
+      "Don't put a mono line above a slide title. Titles stand alone at the top; labels name fields, captions and rows.",
+      "Don't design for other sizes. There is one canvas."
+    ]
+  }
+}

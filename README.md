@@ -2,6 +2,8 @@
 
 Megyes Miklós · MOME Tech Konferencia 2026 · 2 December 2026 · Hungarian
 
+[![Agentic AI a gyakorlatban – cover slide](assets/cover.jpg)](https://claude.ai/artifact/SpY1YGExVbXJofZtaSP3hv)
+
 **[View the presentation](https://claude.ai/artifact/SpY1YGExVbXJofZtaSP3hv)**
 
 Our research explores how AI agents can help process the Hungarian National Museum’s poster collection. The catalogue contains 3,346 poster records, 3,344 with scans. Only 956 records (about 29%) have a public description. Checking each scan against the catalogue and reference books takes time. Agents can do that record by record so historians can focus on questions that require their expertise. [Museum dataset notes](https://github.com/mome-margins-to-models/monorepo/blob/master/projects/nemzeti-plakatgyujtemeny/docs/DATASET.md)

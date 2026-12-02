@@ -2,7 +2,7 @@
 
 Megyes Miklós · MOME Tech Konferencia 2026 · 2 December 2026 · Hungarian
 
-The conference presentation is in development. The working estimate is 10–20 minutes, with the final length still to be confirmed.
+**[View the presentation](https://claude.ai/artifact/SpY1YGExVbXJofZtaSP3hv)**
 
 Our research explores how AI agents can help process the Hungarian National Museum’s poster collection. The catalogue contains 3,346 poster records, 3,344 with scans. Only 956 records (about 29%) have a public description. Checking each scan against the catalogue and reference books takes time. Agents can do that record by record so historians can focus on questions that require their expertise. [Museum dataset notes](https://github.com/mome-margins-to-models/monorepo/blob/master/projects/nemzeti-plakatgyujtemeny/docs/DATASET.md)
 
@@ -25,7 +25,6 @@ Pick a task you repeat across many items, such as checking catalogue entries or 
 
 ## In this repo
 
-- [Final presentation](https://claude.ai/artifact/SpY1YGExVbXJofZtaSP3hv) — the slide deck for the conference talk.
 - [Reference deck](<miklos - v2 - Plakát agentic discovery run (10 minutes).pptx>) — the earlier slide deck we’ll adapt for the conference.
 - [Presentation source notes](presentation-notes.md) — project decisions, evidence, and material to draw on when revising the deck.
 - [Event description](event-description.md) — the conference announcement and programme link.

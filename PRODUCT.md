@@ -36,7 +36,7 @@ A real collection, shown with its real posters, and an honest account of the sta
 
 ## Capabilities and Constraints
 
-- Language: Hungarian. Terms in use: ágens, skill fájl, úti cél, köd, jegy.
+- Language: Hungarian. Glossary (confirmed 2026-12-01): a collection item is "plakát", never "tétel". Write "agent" or "agentic", never "ágens". The wayfinder terms stay in English: Ticket, Target, Fog of War. Also in use: skill fájl, handoff.
 - Facts must match `README.md` and `presentation-notes.md`. Nothing has run yet; the project's own skill files are not written.
 - Slide text and order may be restructured (confirmed 2026-12-01).
 - Images are the museum's poster scans and crops from them. No generated imagery.

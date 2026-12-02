@@ -25,6 +25,7 @@ Pick a task you repeat across many items, such as checking catalogue entries or 
 
 ## In this repo
 
+- [Final presentation](https://claude.ai/artifact/SpY1YGExVbXJofZtaSP3hv) — the slide deck for the conference talk.
 - [Reference deck](<miklos - v2 - Plakát agentic discovery run (10 minutes).pptx>) — the earlier slide deck we’ll adapt for the conference.
 - [Presentation source notes](presentation-notes.md) — project decisions, evidence, and material to draw on when revising the deck.
 - [Event description](event-description.md) — the conference announcement and programme link.
